@@ -56,10 +56,6 @@ public class TeleOpStarter extends OpMode {
             Intake.setPower(0);
         }
 
-        if(gamepad1.y)
-        {
-            Intermediar1.setPower(1);
-            Intermediar2.setPower(1);
-        }
+
     }
 }
